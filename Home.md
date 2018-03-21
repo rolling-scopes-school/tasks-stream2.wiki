@@ -1,6 +1,6 @@
-Deadline         | Folder Name    | Coefficient
------------------|----------------|--------------
-23.03.2018       | /              | 0.1
+Deadline         | Folder Name    |Branch | Coefficient
+-----------------|----------------|-------|--------------
+23.03.2018       | /              |read-me| 0.1
 
 You need to update readme.md file included in each of your repositories with following information:
 1. Name Surname (h1)
