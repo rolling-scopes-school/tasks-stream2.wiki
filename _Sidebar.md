@@ -1,4 +1,5 @@
-Tasks:
+## Tasks:
+
 [1. ReadMe](https://github.com/rolling-scopes-school/tasks-stream2/wiki/1.-ReadMe)
 
 [2. HTML & CSS Basics](https://github.com/rolling-scopes-school/tasks-stream2/wiki/2.-HTML-&-CSS-Basics)
@@ -18,3 +19,4 @@ Tasks:
 [9. Custom JQuery](https://github.com/rolling-scopes-school/tasks-stream2/wiki/9.-Custom-JQuery)
 
 [10. YouTube](https://github.com/rolling-scopes-school/tasks-stream2/wiki/10.-YouTube)
+
